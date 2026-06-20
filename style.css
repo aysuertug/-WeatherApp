@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px,
+        rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    width: 600px;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.city {
+    width: 75%;
+    background: lightblue;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.form {
+    background: lightblue;
+    border-radius: 10px;
+    display: flex;
+}
+
+.cityButton {
+    border: none;
+    color: white;
+    background: mediumblue;
+    width: 25%;
+    border-radius: 0px 10px 10px 0px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.icon img {
+    width: 60px;
+    height: 60px;
+}
+
+.temperature {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 20px 0px;
+}
+
+.details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.details div {
+    background: lightblue;
+    padding: 25px;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+@media (max-width:768px) {
+    .details div {
+        width: 100%;
+    }
+}
+
+.description {
+    font-size: 23px;
+    color: red;
+    padding: 20px 0px;
+}
